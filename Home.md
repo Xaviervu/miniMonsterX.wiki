@@ -32,7 +32,7 @@ Getting Started
 
 ![menu](https://github.com/Xaviervu/miniMonsterX/blob/master/doc/screenShots/2.png?raw=true)
 
-6. If you need to make an output work as an impulse, just press the item for a second and a "sand clock" icon will appear meaning that when you press that output, the controller will tun on (off) the output and the turn it off (on) back again. 
+6. If you need to make an output work as an impulse, just press the item for a second and a "sand clock" icon will appear meaning that when you press that output, the controller will tun on (off) the output and the turn it off (on) back again after a time interval that is set in the minimonster controller. 
 
 ![set an output  "impulse" mode](https://github.com/Xaviervu/miniMonsterX/blob/master/doc/screenShots/5.png?raw=true)
 
